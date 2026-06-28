@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishnu Vardhan Kurmindla | Software Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Vishnu Vardhan Kurmindla, Software Developer with experience in web development, Odoo ERP, Docker, and Machine Learning.">
+    <meta name="keywords" content="Vishnu Vardhan Kurmindla, Software Developer, Odoo, Python, Web Developer, Hyderabad, Machine Learning">
+    <meta name="author" content="Vishnu Vardhan Kurmindla">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Vishnu</span>
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="menu-toggle" id="menuToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="badge">Available for Developer Roles</div>
+                <h1 class="hero-title">Hi, I'm <span class="gradient-text">Vishnu Vardhan</span></h1>
+                <h2 class="hero-subtitle">
+                    <span class="prefix">I am a </span>
+                    <span class="typing" id="typing-text"></span>
+                    <span class="cursor">|</span>
+                </h2>
+                <p class="hero-description">
+                    Motivated software developer based in Hyderabad. Experienced in Python coding, customizing Odoo ERP modules, Docker containerization, and backend database integrations.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Work</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/Vishnu-000" target="_blank" aria-label="GitHub" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                        </svg>
+                    </a>
+                    <a href="https://linkedin.com/in/vishnu-v0426" target="_blank" aria-label="LinkedIn" class="social-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20">
+                            <path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.32 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.79M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="editor-mockup">
+                    <div class="editor-header">
+                        <span class="editor-dot red"></span>
+                        <span class="editor-dot yellow"></span>
+                        <span class="editor-dot green"></span>
+                        <span class="editor-title">developer.json</span>
+                    </div>
+                    <div class="editor-body font-mono">
+                        <span class="j-bracket">{</span>
+                        <div class="j-line"><span class="j-key">"name"</span>: <span class="j-val">"Vishnu Vardhan"</span>,</div>
+                        <div class="j-line"><span class="j-key">"role"</span>: <span class="j-val">"Software Developer"</span>,</div>
+                        <div class="j-line"><span class="j-key">"skills"</span>: <span class="j-bracket">[</span></div>
+                        <div class="j-line indent-1"><span class="j-val">"Python"</span>, <span class="j-val">"Odoo ERP"</span>,</div>
+                        <div class="j-line indent-1"><span class="j-val">"SQL"</span>, <span class="j-val">"Docker"</span>,</div>
+                        <div class="j-line indent-1"><span class="j-val">"Web Dev"</span>, <span class="j-val">"ML"</span></div>
+                        <div class="j-line"><span class="j-bracket">]</span>,</div>
+                        <div class="j-line"><span class="j-key">"experience"</span>: <span class="j-val">"Associate Developer Intern"</span>,</div>
+                        <div class="j-line"><span class="j-key">"location"</span>: <span class="j-val">"Hyderabad, India"</span></div>
+                        <span class="j-bracket">}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">01. About Me</span>
+                <h2 class="section-title">Professional Summary</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="about-grid">
+                <!-- Left Column: Image and Stats -->
+                <div class="about-aside scroll-reveal">
+                    <div class="about-image-wrapper">
+                        <img src="profile.jpg" alt="Vishnu Vardhan Kurmindla" class="about-profile-img">
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-num gradient-text">6+</div>
+                            <div class="stat-label">Months Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-num gradient-text">3+</div>
+                            <div class="stat-label">Projects Coded</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Column: Text Summary -->
+                <div class="about-text scroll-reveal">
+                    <p>
+                        Hello! I'm a software developer based in Hyderabad with a strong educational background in Electronics and Communication Engineering. I focus on developing clean backend logics, web architectures, and containerized deployments.
+                    </p>
+                    <p>
+                        During my internship at <span class="text-highlight">SystemaOps Technologies</span>, I contributed to configuring custom Odoo ERP modules for business pipelines, debugging legacy application components, setting up local Docker environments, and migrating SQL databases across virtual machines.
+                    </p>
+                    <p>
+                        I focus on building functional systems, documenting technical flows, and learning new technologies to solve business requirements.
+                    </p>
+                    <ul class="about-skills-list">
+                        <li>Python & SQL Backend</li>
+                        <li>Odoo ERP Integration</li>
+                        <li>Docker Container Setup</li>
+                        <li>Web Development (HTML, CSS, JS)</li>
+                        <li>Machine Learning Libraries</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience section-padding bg-alt" id="experience">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">02. Career</span>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline-container">
+                <div class="timeline-item scroll-reveal">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-date">January 2026 – Present</span>
+                            <h3 class="timeline-role">Associate Developer - Intern</h3>
+                            <h4 class="timeline-company">SystemaOps Technologies Private Limited</h4>
+                        </div>
+                        <div class="timeline-body">
+                            <p class="location-tag">Hyderabad, Telangana</p>
+                            <ul class="timeline-bullets">
+                                <li>Contributed to the development and maintenance of web applications, enhancing frontend speed and page alignment.</li>
+                                <li>Customized and configured Odoo ERP systems to match specific business structures, optimizing modules for improved client workflows.</li>
+                                <li>Set up Docker containers to isolate development environments, ensuring consistent code testing across local virtual nodes.</li>
+                                <li>Assisted in database migrations and application porting between environments, guaranteeing data consistency and zero file loss.</li>
+                                <li>Worked collaboratively with senior engineers to troubleshoot database errors, refactor code, and optimize system speed.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects section-padding" id="projects">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">03. Works</span>
+                <h2 class="section-title">Projects Showcase</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-header">
+                        <div class="project-folder-icon">
+                            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 0 0 8.716-6.747M12 21a9.004 9.004 0 0 1-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 0 1 7.843 4.582M12 3a8.997 8.997 0 0 0-7.843 4.582m15.686 0A11.953 11.953 0 0 1 12 10.5c-2.905 0-5.64-.73-8.031-2.018m16.062 0C21.433 9.68 22 10.776 22 11.97c0 1.1-.497 2.164-1.393 2.972m-16.062-5.46c-.433.844-.693 1.782-.693 2.778 0 1.25.418 2.38 1.107 3.29" />
+                            </svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Vishnu-000" target="_blank" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                            <a href="https://www.kshetrivafarms.com" target="_blank" aria-label="External Link">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Kshetriva Farms Website</h3>
+                        <p class="project-desc">
+                            Coded and hosted the official portal for Kshetriva Farms. Managed domain setup, DNS records, hosting configurations, and SEO headers. Structured responsive pages to ensure simple navigation and compatibility across devices.
+                        </p>
+                    </div>
+                    <div class="project-tags">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Bootstrap</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-header">
+                        <div class="project-folder-icon">
+                            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 0 1 3 19.875v-6.75ZM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V8.625ZM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 0 1-1.125-1.125V4.125Z" />
+                            </svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Vishnu-000" target="_blank" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Crop & Fertilizer Recommendation</h3>
+                        <p class="project-desc">
+                            Built a Python-based decision system using machine learning models to recommend ideal crops and fertilizers based on nitrogen, phosphorus, potassium, and soil pH metrics. Structured code in Jupyter notebooks using Pandas, NumPy, and Scikit-Learn libraries.
+                        </p>
+                    </div>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Jupyter</span>
+                        <span>Pandas</span>
+                        <span>Scikit-Learn</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card scroll-reveal">
+                    <div class="project-header">
+                        <div class="project-folder-icon">
+                            <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 0 1-1.043 3.296 3.745 3.745 0 0 1-3.296 1.043A3.745 3.745 0 0 1 12 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 0 1-3.296-1.043 3.745 3.745 0 0 1-1.043-3.296A3.745 3.745 0 0 1 3 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 0 1 1.043-3.296 3.746 3.746 0 0 1 3.296-1.043A3.746 3.746 0 0 1 12 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 0 1 3.296 1.043 3.746 3.746 0 0 1 1.043 3.296A3.745 3.745 0 0 1 21 12Z" />
+                            </svg>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/Vishnu-000" target="_blank" aria-label="GitHub">
+                                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Steganography Secure Data Hiding</h3>
+                        <p class="project-desc">
+                            Designed a Python application that encodes secret messages within image pixels using LSB steganography algorithms. The tool modifies raw pixel matrices imperceptibly, ensuring secure text hiding without altering base file properties.
+                        </p>
+                    </div>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>Pillow</span>
+                        <span>Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills section-padding bg-alt" id="skills">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">04. Skills</span>
+                <h2 class="section-title">Technical Expertise</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skills-category scroll-reveal">
+                    <h3>Programming & Databases</h3>
+                    <div class="skills-flex">
+                        <span class="skill-chip">Python</span>
+                        <span class="skill-chip">SQL</span>
+                        <span class="skill-chip">MySQL</span>
+                        <span class="skill-chip">HTML5</span>
+                        <span class="skill-chip">CSS3</span>
+                        <span class="skill-chip">JavaScript</span>
+                        <span class="skill-chip">Jupyter Notebook</span>
+                    </div>
+                </div>
+                <div class="skills-category scroll-reveal">
+                    <h3>Tools & Infrastructure</h3>
+                    <div class="skills-flex">
+                        <span class="skill-chip">Docker</span>
+                        <span class="skill-chip">Odoo ERP</span>
+                        <span class="skill-chip">Git & GitHub</span>
+                        <span class="skill-chip">VS Code</span>
+                        <span class="skill-chip">Linux OS</span>
+                    </div>
+                </div>
+                <div class="skills-category scroll-reveal">
+                    <h3>Professional Qualities</h3>
+                    <div class="skills-flex">
+                        <span class="skill-chip">Problem Solving</span>
+                        <span class="skill-chip">Adaptability</span>
+                        <span class="skill-chip">Time Management</span>
+                        <span class="skill-chip">Teamwork</span>
+                        <span class="skill-chip">Documentation</span>
+                        <span class="skill-chip">Communication</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education section-padding" id="education">
+        <div class="container">
+            <div class="education-grid">
+                <!-- Education Part -->
+                <div class="education-col scroll-reveal">
+                    <div class="section-header">
+                        <span class="section-tag">05. Academics</span>
+                        <h2 class="section-title">Education</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="edu-timeline">
+                        <div class="edu-item">
+                            <span class="edu-date">2021 – 2025</span>
+                            <h3 class="edu-title">B.Tech in Electronics & Communication Engineering</h3>
+                            <h4 class="edu-institute">Institute of Aeronautical Engineering, Hyderabad</h4>
+                            <div class="edu-gpa">GPA: <span class="gpa-val">7.6 / 10</span></div>
+                        </div>
+                        <div class="edu-item">
+                            <span class="edu-date">2019 – 2022</span>
+                            <h3 class="edu-title">Diploma in Electronics & Communication Engineering</h3>
+                            <h4 class="edu-institute">Government Institute of Electronics, Hyderabad</h4>
+                            <div class="edu-gpa">GPA: <span class="gpa-val">8.8 / 10</span></div>
+                        </div>
+                        <div class="edu-item">
+                            <span class="edu-date">Completed 2019</span>
+                            <h3 class="edu-title">Secondary School Certificate (SSC)</h3>
+                            <h4 class="edu-institute">Sadhana High School</h4>
+                            <div class="edu-gpa">GPA: <span class="gpa-val">9.2 / 10</span></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Certifications Part -->
+                <div class="education-col scroll-reveal">
+                    <div class="section-header">
+                        <span class="section-tag">06. Badges</span>
+                        <h2 class="section-title">Certifications</h2>
+                        <div class="title-underline"></div>
+                    </div>
+                    <div class="cert-grid">
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <h3 class="cert-name">Python Programming</h3>
+                                <p class="cert-provider">Reliance Foundation Skilling Academy</p>
+                            </div>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <h3 class="cert-name">Introduction to Web Design</h3>
+                                <p class="cert-provider">LinkedIn Learning</p>
+                            </div>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <h3 class="cert-name">Problem Solving (Intermediate)</h3>
+                                <p class="cert-provider">HackerRank</p>
+                            </div>
+                        </div>
+                        <div class="cert-card">
+                            <div class="cert-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div class="cert-info">
+                                <h3 class="cert-name">C Programming</h3>
+                                <p class="cert-provider">Udemy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section-padding bg-alt" id="contact">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="section-tag">07. Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+            
+            <div class="contact-card scroll-reveal">
+                <p class="contact-card-prompt">
+                    I am currently open to entry-level Software Engineering and Associate Developer roles. If you have an opportunity or want to connect, feel free to reach out!
+                </p>
+                <div class="contact-info-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:vishnu02896@gmail.com" class="contact-link" id="email-text">vishnu02896@gmail.com</a>
+                        </div>
+                        <button class="copy-btn" data-copy="vishnu02896@gmail.com" aria-label="Copy Email">Copy</button>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+918367696306" class="contact-link">+91 8367696306</a>
+                        </div>
+                        <button class="copy-btn" data-copy="+918367696306" aria-label="Copy Phone">Copy</button>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-text">Hyderabad, India</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Vishnu Vardhan Kurmindla.</p>
+            <div class="footer-bottom-links">
+                <a href="https://github.com/Vishnu-000" target="_blank">GitHub</a>
+                <a href="https://linkedin.com/in/vishnu-v0426" target="_blank">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Script -->
+    <script src="script.js"></script>
+</body>
+</html>
